@@ -1,0 +1,48 @@
+/*
+ Theme Name:   Astra Child Arikay
+ Theme URI:    http://example.com/astra-child-arikay/
+ Description:  Astra Child Theme for Arikay Transparent Real Estate
+ Author:       Antigravity
+ Author URI:   http://example.com
+ Template:     astra
+ Version:      1.0.0
+ License:      GNU General Public License v2 or later
+ License URI:  http://www.gnu.org/licenses/gpl-2.0.html
+ Text Domain:  astra-child-arikay
+*/
+
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Montserrat:wght@700&display=swap');
+
+/* Design System Tokens */
+:root {
+  --color-primary: #000000;
+  --color-secondary: #5d5f5f;
+  --color-surface: #f9f9f9;
+  --color-surface-dim: #dadada;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface: #1a1c1c;
+  --color-outline: #7e7576;
+  --color-outline-variant: #cfc4c5;
+  --color-background: #f9f9f9;
+  --color-on-background: #1a1c1c;
+
+  --font-display-lg: 'Montserrat', sans-serif;
+  --font-body-lg: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font-body-lg);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display-lg);
+  color: var(--color-primary);
+}
+
+/* Sharp edges */
+* {
+  border-radius: 0 !important;
+}
